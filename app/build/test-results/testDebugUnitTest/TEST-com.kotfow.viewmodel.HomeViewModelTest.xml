@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kotfow.viewmodel.HomeViewModelTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-17T17:59:05.906Z" hostname="Lokeshs-MacBook-Pro.local" time="0.943">
+  <properties/>
+  <testcase name="refresh emits success when use case succeeds" classname="com.kotfow.viewmodel.HomeViewModelTest" time="0.943"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/lokeshrathod/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.17/e3c251a39dc90badaf71c83427ba46840f219d8d/byte-buddy-agent-1.14.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

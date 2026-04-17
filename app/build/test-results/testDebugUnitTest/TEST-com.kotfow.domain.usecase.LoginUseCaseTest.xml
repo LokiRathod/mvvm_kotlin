@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kotfow.domain.usecase.LoginUseCaseTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-17T17:59:05.833Z" hostname="Lokeshs-MacBook-Pro.local" time="0.071">
+  <properties/>
+  <testcase name="returns otp session from repository" classname="com.kotfow.domain.usecase.LoginUseCaseTest" time="0.071"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
